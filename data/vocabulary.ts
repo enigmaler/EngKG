@@ -1,0 +1,201 @@
+import { VocabularyWord } from '@/types'
+
+export const vocabularyData: VocabularyWord[] = [
+  // Beginner - Greetings
+  {
+    id: '1',
+    english: 'Hello',
+    kyrgyz: 'Салам',
+    pronunciation: 'həˈloʊ',
+    exampleEnglish: 'Hello, how are you?',
+    exampleKyrgyz: 'Салам, кандайсың?',
+    category: 'Greetings',
+    difficulty: 'beginner',
+  },
+  {
+    id: '2',
+    english: 'Goodbye',
+    kyrgyz: 'Кош бол',
+    pronunciation: 'ɡʊdˈbaɪ',
+    exampleEnglish: 'Goodbye, see you tomorrow!',
+    exampleKyrgyz: 'Кош бол, эртең көрүшөбүз!',
+    category: 'Greetings',
+    difficulty: 'beginner',
+  },
+  {
+    id: '3',
+    english: 'Thank you',
+    kyrgyz: 'Рахмат',
+    pronunciation: 'θæŋk juː',
+    exampleEnglish: 'Thank you for your help.',
+    exampleKyrgyz: 'Жардамыңызга рахмат.',
+    category: 'Greetings',
+    difficulty: 'beginner',
+  },
+  {
+    id: '4',
+    english: 'Please',
+    kyrgyz: 'Өтүнөмүн',
+    pronunciation: 'pliːz',
+    exampleEnglish: 'Please, can you help me?',
+    exampleKyrgyz: 'Өтүнөмүн, мага жардам бере аласыңарбы?',
+    category: 'Greetings',
+    difficulty: 'beginner',
+  },
+  {
+    id: '5',
+    english: 'Yes',
+    kyrgyz: 'Ооба',
+    pronunciation: 'jes',
+    exampleEnglish: 'Yes, I understand.',
+    exampleKyrgyz: 'Ооба, мен түшүндүм.',
+    category: 'Common Words',
+    difficulty: 'beginner',
+  },
+  {
+    id: '6',
+    english: 'No',
+    kyrgyz: 'Жок',
+    pronunciation: 'noʊ',
+    exampleEnglish: 'No, I don\'t know.',
+    exampleKyrgyz: 'Жок, мен билбейм.',
+    category: 'Common Words',
+    difficulty: 'beginner',
+  },
+  // Beginner - Family
+  {
+    id: '7',
+    english: 'Family',
+    kyrgyz: 'Үй-бүлө',
+    pronunciation: 'ˈfæməli',
+    exampleEnglish: 'I love my family.',
+    exampleKyrgyz: 'Мен үй-бүлөмдү сүйөм.',
+    category: 'Family',
+    difficulty: 'beginner',
+  },
+  {
+    id: '8',
+    english: 'Mother',
+    kyrgyz: 'Эне',
+    pronunciation: 'ˈmʌðər',
+    exampleEnglish: 'My mother is kind.',
+    exampleKyrgyz: 'Менин энем меймандүү.',
+    category: 'Family',
+    difficulty: 'beginner',
+  },
+  {
+    id: '9',
+    english: 'Father',
+    kyrgyz: 'Ата',
+    pronunciation: 'ˈfɑːðər',
+    exampleEnglish: 'My father works hard.',
+    exampleKyrgyz: 'Менин атам эмгектенет.',
+    category: 'Family',
+    difficulty: 'beginner',
+  },
+  {
+    id: '10',
+    english: 'Brother',
+    kyrgyz: 'Бир тууган',
+    pronunciation: 'ˈbrʌðər',
+    exampleEnglish: 'I have one brother.',
+    exampleKyrgyz: 'Менде бир бир тууган бар.',
+    category: 'Family',
+    difficulty: 'beginner',
+  },
+  {
+    id: '11',
+    english: 'Sister',
+    kyrgyz: 'Эже же бир тууган',
+    pronunciation: 'ˈsɪstər',
+    exampleEnglish: 'My sister is studying.',
+    exampleKyrgyz: 'Менин эжем окуйт.',
+    category: 'Family',
+    difficulty: 'beginner',
+  },
+  // Intermediate - Daily Activities
+  {
+    id: '12',
+    english: 'Work',
+    kyrgyz: 'Жумуш',
+    pronunciation: 'wɜːrk',
+    exampleEnglish: 'I go to work every day.',
+    exampleKyrgyz: 'Мен ар күнү жумушка барам.',
+    category: 'Daily Activities',
+    difficulty: 'intermediate',
+  },
+  {
+    id: '13',
+    english: 'Study',
+    kyrgyz: 'Окуу',
+    pronunciation: 'ˈstʌdi',
+    exampleEnglish: 'I study English every evening.',
+    exampleKyrgyz: 'Мен ар кечте англис тилин окуйм.',
+    category: 'Daily Activities',
+    difficulty: 'intermediate',
+  },
+  {
+    id: '14',
+    english: 'Exercise',
+    kyrgyz: 'Көнүгүү',
+    pronunciation: 'ˈeksərsaɪz',
+    exampleEnglish: 'Exercise is good for health.',
+    exampleKyrgyz: 'Көнүгүү ден соолук үчүн жакшы.',
+    category: 'Daily Activities',
+    difficulty: 'intermediate',
+  },
+  {
+    id: '15',
+    english: 'Cooking',
+    kyrgyz: 'Аш бышыруу',
+    pronunciation: 'ˈkʊkɪŋ',
+    exampleEnglish: 'I enjoy cooking on weekends.',
+    exampleKyrgyz: 'Мен дем алыш күндөрү аш бышырууну жакшы көрөм.',
+    category: 'Daily Activities',
+    difficulty: 'intermediate',
+  },
+  // Advanced - Business
+  {
+    id: '16',
+    english: 'Business',
+    kyrgyz: 'Бизнес',
+    pronunciation: 'ˈbɪznəs',
+    exampleEnglish: 'He started his own business.',
+    exampleKyrgyz: 'Ал өз бизнесин баштады.',
+    category: 'Business',
+    difficulty: 'advanced',
+  },
+  {
+    id: '17',
+    english: 'Meeting',
+    kyrgyz: 'Жыйын',
+    pronunciation: 'ˈmiːtɪŋ',
+    exampleEnglish: 'We have a meeting at 3 PM.',
+    exampleKyrgyz: 'Бизде саат 15:00дө жыйын бар.',
+    category: 'Business',
+    difficulty: 'advanced',
+  },
+  {
+    id: '18',
+    english: 'Agreement',
+    kyrgyz: 'Макулдук',
+    pronunciation: 'əˈɡriːmənt',
+    exampleEnglish: 'We reached an agreement.',
+    exampleKyrgyz: 'Биз макулдукка келдик.',
+    category: 'Business',
+    difficulty: 'advanced',
+  },
+]
+
+export const getVocabularyByCategory = (category: string) => {
+  return vocabularyData.filter(word => word.category === category)
+}
+
+export const getVocabularyByDifficulty = (difficulty: 'beginner' | 'intermediate' | 'advanced') => {
+  return vocabularyData.filter(word => word.difficulty === difficulty)
+}
+
+export const getCategories = () => {
+  return Array.from(new Set(vocabularyData.map(word => word.category)))
+}
+
